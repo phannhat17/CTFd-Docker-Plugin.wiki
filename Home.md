@@ -1,0 +1,1 @@
+Welcome to the CTFd-Docker-Plugin Wiki! This plugin enhances the CTFd (Capture The Flag) platform by integrating Docker to create ephemeral containers for CTF challenges. It is an upgraded version of the original [andyjsmith/CTFd-Docker-Plugin](https://github.com/andyjsmith/CTFd-Docker-Plugin), developed by [phannhat17](https://github.com/phannhat17).
